@@ -1,8 +1,8 @@
 # Hi, I'm Anas 👋
 Software engineer: iOS (Swift/SwiftUI), Flutter, ASP.NET Core. Karachi, Pakistan.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-HANDLE)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-anas-naeem/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anasnaeem914@gmail.comL)
 
 ## Tech stack
 ![Tech stack](https://skillicons.dev/icons?i=swift,flutter,dart,cs,dotnet,python,fastapi,ts,nodejs,postgres,sqlite,git)
